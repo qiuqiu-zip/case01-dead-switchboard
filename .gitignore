@@ -1,0 +1,5 @@
+.DS_Store
+dist/
+releases/
+ITCH_UPLOAD_GUIDE.md
+store-assets/*raw*
